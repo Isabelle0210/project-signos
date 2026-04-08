@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<signos>
+	<signo>
+		<dataInicio>21/03</dataInicio>
+		<dataFim>19/04</dataFim>
+		<signoNome>Aries</signoNome>
+		<descricao>Determinado, dinamico e com forte espirito de iniciativa.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>20/04</dataInicio>
+		<dataFim>20/05</dataFim>
+		<signoNome>Touro</signoNome>
+		<descricao>Estavel, persistente e ligado ao conforto e seguranca.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>21/05</dataInicio>
+		<dataFim>20/06</dataFim>
+		<signoNome>Gemeos</signoNome>
+		<descricao>Comunicativo, curioso e versatil em diferentes situacoes.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>21/06</dataInicio>
+		<dataFim>22/07</dataFim>
+		<signoNome>Cancer</signoNome>
+		<descricao>Sensivel, intuitivo e bastante conectado as emocoes.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>23/07</dataInicio>
+		<dataFim>22/08</dataFim>
+		<signoNome>Leao</signoNome>
+		<descricao>Carismatico, criativo e com forte presenca pessoal.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>23/08</dataInicio>
+		<dataFim>22/09</dataFim>
+		<signoNome>Virgem</signoNome>
+		<descricao>Organizado, pratico e atento aos pequenos detalhes.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>23/09</dataInicio>
+		<dataFim>22/10</dataFim>
+		<signoNome>Libra</signoNome>
+		<descricao>Diplomatico, equilibrado e voltado para harmonia.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>23/10</dataInicio>
+		<dataFim>21/11</dataFim>
+		<signoNome>Escorpiao</signoNome>
+		<descricao>Intenso, estrategico e emocionalmente profundo.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>22/11</dataInicio>
+		<dataFim>21/12</dataFim>
+		<signoNome>Sagitario</signoNome>
+		<descricao>Otimista, aventureiro e amante de liberdade.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>22/12</dataInicio>
+		<dataFim>19/01</dataFim>
+		<signoNome>Capricornio</signoNome>
+		<descricao>Responsavel, disciplinado e focado em objetivos.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>20/01</dataInicio>
+		<dataFim>18/02</dataFim>
+		<signoNome>Aquario</signoNome>
+		<descricao>Original, independente e voltado para inovacao.</descricao>
+	</signo>
+	<signo>
+		<dataInicio>19/02</dataInicio>
+		<dataFim>20/03</dataFim>
+		<signoNome>Peixes</signoNome>
+		<descricao>Empatico, imaginativo e com grande sensibilidade.</descricao>
+	</signo>
+</signos>
